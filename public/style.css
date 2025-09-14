@@ -1,0 +1,139 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+body {
+   font-family: 'Poppins', sans-serif;
+   background: linear-gradient(135deg, #8e2de2, #ff416c, #ffb347);
+   background-size: 400% 400%;
+   animation: animateBG 15s ease infinite;
+   margin: 0;
+   padding: 0;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   min-height: 100vh;
+   color: #fff;
+   text-align: center;
+}
+
+@keyframes animateBG {
+   0% {
+      background-position: 0% 50%;
+   }
+
+   50% {
+      background-position: 100% 50%;
+   }
+
+   100% {
+      background-position: 0% 50%;
+   }
+}
+
+.container {
+   background: linear-gradient(145deg, #ff9a9e, #fcb69f);
+   padding: 2rem;
+   border-radius: 20px;
+   box-shadow: 0 12px 35px rgba(0, 0, 0, 0.25);
+   width: 90%;
+   max-width: 400px;
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+}
+
+h1 {
+   font-size: 2rem;
+   margin-bottom: 1.5rem;
+   color: #fff;
+   font-weight: 700;
+   text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.3);
+}
+
+#coinInput {
+   padding: 12px 15px;
+   width: 100%;
+   max-width: 100%;
+   border: none;
+   border-radius: 12px;
+   font-size: 1rem;
+   outline: none;
+   margin-bottom: 1.5rem;
+   background: rgba(255, 255, 255, 0.2);
+   color: #fff;
+   font-weight: 600;
+   box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+   transition: all 0.3s ease;
+   backdrop-filter: blur(5px);
+}
+
+#coinInput::placeholder {
+   color: rgba(255, 255, 255, 0.7);
+}
+
+#coinInput:focus {
+   box-shadow: 0 0 12px rgba(255, 105, 180, 0.8);
+   background: rgba(255, 255, 255, 0.25);
+}
+
+button {
+   padding: 12px 25px;
+   width: 100%;
+   max-width: 100%;
+   background: #ff416c;
+   color: #fff;
+   border: none;
+   border-radius: 12px;
+   cursor: pointer;
+   font-size: 1rem;
+   font-weight: 600;
+   transition: all 0.3s ease;
+   box-shadow: 0 5px 15px rgba(255, 65, 108, 0.3);
+}
+
+button:hover {
+   background: #ff6a88;
+   transform: translateY(-2px);
+   box-shadow: 0 8px 25px rgba(255, 65, 108, 0.5);
+}
+
+#priceDisplay {
+   margin-top: 1.5rem;
+   font-size: 1.2rem;
+   font-weight: 700;
+   color: #fff;
+   text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.3);
+   min-height: 35px;
+   width: 100%;
+   word-wrap: break-word;
+}
+
+/* Responsive font scaling */
+@media (max-width: 480px) {
+   h1 {
+      font-size: 1.5rem;
+   }
+
+   #coinInput,
+   button {
+      font-size: 0.95rem;
+   }
+
+   #priceDisplay {
+      font-size: 1.1rem;
+   }
+}
+
+@media (max-width: 320px) {
+   h1 {
+      font-size: 1.2rem;
+   }
+
+   #coinInput,
+   button {
+      font-size: 0.9rem;
+   }
+
+   #priceDisplay {
+      font-size: 1rem;
+   }
+}
